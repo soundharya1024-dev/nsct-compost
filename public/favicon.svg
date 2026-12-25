@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e4d36"/>
+      <stop offset="100%" stop-color="#122e20"/>
+    </linearGradient>
+    <linearGradient id="leafL" x1="16" y1="16" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9bd19b"/>
+      <stop offset="100%" stop-color="#4e8c5b"/>
+    </linearGradient>
+    <linearGradient id="leafR" x1="48" y1="14" x2="31" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dcefd8"/>
+      <stop offset="100%" stop-color="#76b07f"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#bg)"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="15.5" stroke="#d9b775" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Sunlit golden arc -->
+  <path d="M18 22C21.5 14.5 26.5 11.5 32 11.5C37.5 11.5 42.5 14.5 46 22" stroke="#e4c27a" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Organic leaves -->
+  <path d="M32 39C32 28 24 21 15.5 22.5C15.5 31.5 22.5 38.5 32 39Z" fill="url(#leafL)"/>
+  <path d="M32 39C32 25.5 40.5 18 49 19.5C49 29 42 37.5 32 39Z" fill="url(#leafR)"/>
+  <path d="M32 42V25" stroke="#f5f1e8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Terracotta & humus soil layers -->
+  <path d="M13 44.5C19 41.2 25.5 40.5 32 42C38.5 43.5 45 42.8 51 40.5C49.5 46 43 50 32 50C21 50 15 47.8 13 44.5Z" fill="#c97a4a"/>
+  <path d="M16 49C22 47.2 27 46.8 32 47.5C37 48.2 42.5 48 48 46.5C45.5 51.5 39.5 54 32 54C24.5 54 18.8 52 16 49Z" fill="#8b5230"/>
+</svg>
